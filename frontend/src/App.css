@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  display: flex;
+}
+
+.sidebar {
+  width: 25%;
+  height: 100vh;
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.camera-card {
+  background: #334155;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.camera-card h4 {
+  margin: 0;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.dashboard {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.dashboard-card {
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+}
+
+.camera-form {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.camera-form input {
+  padding: 10px;
+}
+
+.camera-form button {
+  padding: 10px 20px;
+}
